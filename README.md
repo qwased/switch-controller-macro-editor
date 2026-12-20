@@ -2,7 +2,7 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![PySide6](https://img.shields.io/badge/GUI-PySide6%20(Qt6)-green.svg)](https://pypi.org/project/PySide6/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)]()
 
 > 📌 **项目关联声明**：  
@@ -153,7 +153,7 @@ switch-controller-macro-editor/
 ├── 启动宏编辑器.bat             # Windows 便捷启动脚本
 ├── build_exe.bat               # 独立 EXE 一键打包脚本
 ├── requirements.txt            # 项目依赖列表
-├── LICENSE                     # MIT 开源许可证
+├── LICENSE                     # MITNC-1.0 许可证
 ├── README.md                   # 完整说明文档
 ├── samples/                    # 经典宏文件样例库
 │   ├── 天妇罗风扇L.json
@@ -175,4 +175,4 @@ switch-controller-macro-editor/
 
 ## 📄 开源许可证
 
-本项目基于 [MIT License](LICENSE) 协议开源。欢迎提交 Issue 或 Pull Request！
+本项目基于 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 协议开源。欢迎提交 Issue 或 Pull Request！
